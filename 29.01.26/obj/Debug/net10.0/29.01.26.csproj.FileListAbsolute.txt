@@ -1,0 +1,15 @@
+C:\Users\shmid\source\repos\29.01.26\29.01.26\bin\Debug\net10.0\29.01.26.exe
+C:\Users\shmid\source\repos\29.01.26\29.01.26\bin\Debug\net10.0\29.01.26.deps.json
+C:\Users\shmid\source\repos\29.01.26\29.01.26\bin\Debug\net10.0\29.01.26.runtimeconfig.json
+C:\Users\shmid\source\repos\29.01.26\29.01.26\bin\Debug\net10.0\29.01.26.dll
+C:\Users\shmid\source\repos\29.01.26\29.01.26\bin\Debug\net10.0\29.01.26.pdb
+C:\Users\shmid\source\repos\29.01.26\29.01.26\obj\Debug\net10.0\29.01.26.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shmid\source\repos\29.01.26\29.01.26\obj\Debug\net10.0\29.01.26.AssemblyInfoInputs.cache
+C:\Users\shmid\source\repos\29.01.26\29.01.26\obj\Debug\net10.0\29.01.26.AssemblyInfo.cs
+C:\Users\shmid\source\repos\29.01.26\29.01.26\obj\Debug\net10.0\29.01.26.csproj.CoreCompileInputs.cache
+C:\Users\shmid\source\repos\29.01.26\29.01.26\obj\Debug\net10.0\29.01.26.sourcelink.json
+C:\Users\shmid\source\repos\29.01.26\29.01.26\obj\Debug\net10.0\29.01.26.dll
+C:\Users\shmid\source\repos\29.01.26\29.01.26\obj\Debug\net10.0\refint\29.01.26.dll
+C:\Users\shmid\source\repos\29.01.26\29.01.26\obj\Debug\net10.0\29.01.26.pdb
+C:\Users\shmid\source\repos\29.01.26\29.01.26\obj\Debug\net10.0\29.01.26.genruntimeconfig.cache
+C:\Users\shmid\source\repos\29.01.26\29.01.26\obj\Debug\net10.0\ref\29.01.26.dll
